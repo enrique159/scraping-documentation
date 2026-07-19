@@ -1,0 +1,17 @@
+{
+  "name": "documentation-to-markdown",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Exporta sitios de documentación a Markdown para usarlos como fuentes en NotebookLM.",
+  "scripts": {
+    "scrape": "node src/scrape.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0",
+    "turndown": "^7.2.0"
+  }
+}

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="utf-8"><title>Lección uno</title></head>
+  <body>
+    <aside>
+      <nav aria-label="Navegación">
+        <a href="/guide/">Inicio</a>
+        <button aria-expanded="false" onclick="this.setAttribute('aria-expanded', 'true'); document.querySelector('#modulo').hidden = false">Módulo 1</button>
+        <div id="modulo" hidden><a href="/guide/modulo/leccion-1.html">Lección 1</a></div>
+      </nav>
+    </aside>
+    <main><article><h1>Lección 1</h1><p>Contenido de una sección anidada.</p><pre><code class="language-js">console.log('hola');</code></pre></article></main>
+  </body>
+</html>
